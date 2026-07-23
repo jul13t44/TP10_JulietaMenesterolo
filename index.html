@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Productos</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Registro de Productos</h1>
+
+    <label>Nombre del producto:</label><br>
+    <input type="text" id="nombre"><br><br>
+
+    <label>Precio:</label><br>
+    <input type="number" id="precio"><br><br>
+
+    <button onclick="registrarProducto()">Registrar</button>
+    <button onclick="cambiarPagina('informacion.html')">
+        Ir a Información
+    </button>
+
+    <br><br>
+
+    <div id="resultado" style="display:none; border:1px solid black; padding:10px; width:250px;">
+        <p id="textoNombre"></p>
+        <p id="textoPrecio"></p>
+
+        <button onclick="limpiar()">Limpiar</button>
+    </div>
+
+</body>
+</html>
